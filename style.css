@@ -1,0 +1,47 @@
+/* 노말라이즈 */
+body,
+ul,
+li,
+h1 {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 바디 */
+body {
+  height: 5000px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* 헤더 */
+header {
+  width: 100%;
+  height: 157.8px;
+  border: 0.1px solid red;
+  position: fixed;
+}
+
+/* 탑 바 */
+.top_bar {
+  border: 0.1px solid blue;
+  min-width: 1080px;
+  height: 100%;
+  position: relative;
+}
+
+/* 로고 */
+.logo {
+  background: url(https://www.donga.co.kr/images/common/logo_fff.png);
+  background-size: contain;
+  width: 209px;
+  height: 27.8px;
+  position: absolute;
+  top: 48px;
+  left: 88px;
+}
